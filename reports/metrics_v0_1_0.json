@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-17T03:08:04.150765",
-  "modelo": "/content/projeto_manutencao_preditiva_mlops/models/modelo_manutencao_v0_1_0.joblib",
+  "timestamp": "2026-12-20T21:25:41.957776",
+  "modelo": "/workspaces/projeto-manutencao-preventiva/models/modelo_manutencao_v0_1_0.joblib",
   "acuracia": 0.7208333333333333,
   "precisao": 0.7060185185185185,
   "revocacao": 0.594541910331384,
