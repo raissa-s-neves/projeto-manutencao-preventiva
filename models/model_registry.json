@@ -1,0 +1,8 @@
+{
+    "model_name": "modelo_manutencao_preditiva",
+    "model_version": "0.1.0",
+    "artifact_path": "/content/projeto_manutencao_preditiva_mlops/models/modelo_manutencao_v0_1_0.joblib",
+    "metrics_path": "/content/projeto_manutencao_preditiva_mlops/reports/metrics_v0_1_0.json",
+    "registered_at": "2026-12-17T01:13:08.779517",
+    "target": "falha_7dias"
+}

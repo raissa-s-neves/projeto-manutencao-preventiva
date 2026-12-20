@@ -1,0 +1,11 @@
+{
+    "dataset_carregado": true,
+    "dados_faltantes_identificados": true,
+    "duplicados_removidos": true,
+    "pipeline_preprocessamento_criado": true,
+    "modelo_treinado": true,
+    "metricas_calculadas": true,
+    "predicao_novo_registro_realizada": true,
+    "modelo_salvo": true,
+    "registry_salvo": true
+}

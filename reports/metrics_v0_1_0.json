@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-17T03:08:04.150765",
+  "modelo": "/content/projeto_manutencao_preditiva_mlops/models/modelo_manutencao_v0_1_0.joblib",
+  "acuracia": 0.7208333333333333,
+  "precisao": 0.7060185185185185,
+  "revocacao": 0.594541910331384,
+  "f1_score": 0.6455026455026455,
+  "roc_auc": 0.7903646387519826,
+  "matriz_confusao": [
+    [
+      560,
+      127
+    ],
+    [
+      208,
+      305
+    ]
+  ]
+}
