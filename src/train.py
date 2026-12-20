@@ -22,7 +22,9 @@ def carregar_dados_processados(caminho_csv: Path = PROCESSED_DATA_PATH) -> tuple
 
 
 def criar_pipeline(X: pd.DataFrame) -> Pipeline:
-    colunas_categoricas = X.select_dtypes(include=["object", "category", "bool"]).columns.tolist()
+    colunas_categoricas = X.select_dtypes(
+        include=["object", "string", "category", "bool"]
+    ).columns.tolist()
     colunas_numericas = [col for col in X.columns if col not in colunas_categoricas]
 
     preprocessador = ColumnTransformer(
