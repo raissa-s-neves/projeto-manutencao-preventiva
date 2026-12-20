@@ -1,16 +1,11 @@
 from datetime import datetime
 import json
 from pathlib import Path
-import sys
 from typing import Any, Optional
 import joblib
 from fastapi import FastAPI, HTTPException
 import pandas as pd
 from pydantic import BaseModel, ConfigDict
-
-BASE_DIR = Path("/content/projeto_manutencao_preditiva_mlops")
-if str(BASE_DIR) not in sys.path:
-    sys.path.insert(0, str(BASE_DIR))
 
 from src.config import MODEL_PATH, REGISTRY_PATH
 
